@@ -124,4 +124,3 @@ If doing the complete process with all tests and flashing of FPGA and MCU, the f
 * Adjustable current source (or several fixed sources)
 
 Run `lynsyn_tester` and follow the on-screen instructions.
-a

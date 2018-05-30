@@ -70,5 +70,3 @@ When done, a summary of the results is found by pressing the "Summary" button on
 To visualise profile data in the CFG, make sure to select the "CFG" tab and then choose which profile parameter to visualise with the combobox widget in the CFG toolbar.  To visualise the profile data in a Gantt-like graph, choose the "Profile Graph" tab.  To visualise the profile data in a table, choose the "Profile Table" tab.
 
 For all the visualisations, only one core and one current sensor is visualised at a time.  Two combobox widgets in the main toolbar are used to select core and sensor.
-
-a
