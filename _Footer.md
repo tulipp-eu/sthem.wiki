@@ -1,1 +1,1 @@
-STHEM, TULIPP EU Project
+![TULIPP EU Project1](images/tulipp.png)
