@@ -16,18 +16,7 @@ The analysis utility has three main features:
 
 [[Profiling]]
 
-# Automatic Design Space Exploration
-
-Automatic DSE is the last major feature of the analysis utility.  The DSE component allows automatically compiling and profiling a large number of variants of the code, in order to find the best one.  This is useful when there is some parameter that can be tuned, where it is not obvious which parameter value is the best one.  The DSE component can then search through the parameter space and report the best one.
-
-In the current version of the analysis utility, the DSE component supports tuning at the loop pipeline level.  In an HLS HW function, loops can be pipelined and unrolled.  To get the best possible performance, the designer has to specify pipelining using #pragma statements.  If there is a hierarchy of loops, the HLS tool needs to know at which loop level the iterations are to be executed in a single cycle.  Every loop below this level will then be unrolled.  See the Xilinx HLS user guide for more information on loop pipelining.
-
-It is not always easy to see which loop level is the best one, or how choosing different levels will affect run-time, energy consumption and logic size.  An automatic DSE algorithm will allow you to automatically try out a large number of solutions and report the results in a graph.  The DSE component of the analysis utility provides this feature.
-
-![DSE results](images/dseresults.png)
-![DSE results](images/dseresults2.png)
-
-The figures above shows how results are visualised after completion of the automatic DSE.  The best solution, given a property to optimise for, is displayed at the top.  The user can choose to copy the best solution to the project directory and continue development on that one.  A graph with all solutions are shown at the bottom.  Different properties can be chosen for the different axes in order to display different dimensions of the solution space.  One figure shows run-time vs energy.  For this application the relationship is completely linear, so the pareto front consists of just a single point.  A more interesting pareto front is found in the other figure where the number of utilised DSPs vs energy is shown.
+[[Automatic Design Space Exploration]]
 
 # Project Creation
 
