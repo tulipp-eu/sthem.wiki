@@ -10,7 +10,7 @@ The TULIPP toolchain is called STHEM - an acronym for *Supporting uTilities for 
 
 * *Vendor Tools (VTs)*: VTs are existing, industry-grade tool packages that are critical to enable the development process on a particular platform, and they are commonly supplied by platform vendors or third-party companies. 
 
-* *Utilities*:  Utilities are smaller tool packages provided by the TULIPP project that are designed to resolve limitations in, or provide improvements to, existing VTs, especially with focus on development of energy efficient embedded image processing applications. 
+* *Utilities*: Utilities are smaller tool packages provided by the TULIPP project that are designed to resolve limitations in existing VTs, or to provide extra functionality not available in the VTs.  The utilities especially focuses on development of energy efficient embedded image processing applications.
 
 # Contents
 
