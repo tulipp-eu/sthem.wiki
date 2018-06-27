@@ -35,7 +35,7 @@ Open the project you want to profile.
 
 ![Toolbars explained](images/toolbar_explained.svg.png)
 
-The project must be built using the analysis utility.  Even if you have built it earlier in SDSoC it must be rebuilt here because the build process is different.
+The project should be built using the analysis utility.  Even if you have built it earlier in SDSoC it should be rebuilt here to get full access to all features of the analysis tool. 
 
 Use the build toolbar (see the figure above).  "Make CFG" will be fast and only build the CFG which will then be visualised.  This is useful if you only want to investigate the CFG of a project without going through the entire build process.  "Make bin" will build the entire project, including CFG, binary and FPGA bitfile.
 
