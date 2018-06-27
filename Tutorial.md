@@ -31,10 +31,6 @@ The first step is to create a project in SDSoC that you want to profile.  The an
 
 Open the project you want to profile.
 
-You might need to modify the system include directories in order to do a successful compile.
-
-Open the "File->Project settings" dialogue and edit the "Build - System include directories" field. 
-
 # Building
 
 ![Toolbars explained](images/toolbar_explained.svg.png)
