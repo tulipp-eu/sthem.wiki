@@ -8,18 +8,6 @@ The analysis utility has three main features:
 
 * The last major feature of the analysis utility is the automatic DSE component.  In the current version, the DSE component enables the developer to automatically search through different variants of the HLS parts of the system and present the best solution to the developer.
 
-# Contents
-
-[[Build Instructions]]
-
-[[CFG Analysis]]
-
-[[Profiling]]
-
-[[Automatic Design Space Exploration]]
-
-[[Project Creation]]
-
 # Intended Workflow
 
 The following is one possible workflow involving the analysis utility,
@@ -27,16 +15,18 @@ and demonstrates how the different components of the analysis utility
 fit together:
 
 * Start with a SW project in SDSoC
-
 * Profile with the analysis utility
-
 * Use the CFG and Gantt views to find the hot parts of the project which are to be converted to HW using HLS
-
 * Use the HLS compatibility analysis to identify incompatibilities with the HLS tool
-
 * Modify the source code accordingly
-
 * Compile and profile the new SW/HW project
-
 * Run DSE on the HW function to find the best pipeline solution
+
+# Contents
+
+[[Build Instructions]]
+[[Project Creation]]
+[[CFG Analysis]]
+[[Profiling]]
+[[Automatic Design Space Exploration]]
 
