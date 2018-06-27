@@ -6,14 +6,14 @@ The starting point of the generic development process is a baseline application 
 
 ## Example Workflow using STHEM
 
-The following is one possible workflow involving the analysis utility,
-and demonstrates how the different components of the analysis utility
-fit together and supports the generic development process. 
+The following is one possible workflow involving the TULIPP utilities,
+and demonstrates how the different components of the utilities
+fit together and support the generic development process. 
 
 * Start with a SW project in SDSoC
-* Profile with the analysis utility
-* Use the CFG and Gantt views to find the hot parts of the project which are to be converted to HW using HLS
-* Use the HLS compatibility analysis to identify incompatibilities with the HLS tool
+* Profile with the [[analysis tool|Analysis Utility]] using the [[PMU|Power Measurement Utility]]
+* Use the CFG and Gantt views of the analysis tool to find the hot parts of the project which are to be converted to HW using HLS
+* Use the HLS compatibility analysis of the analysis tool to identify incompatibilities with the HLS tool
 * Modify the source code accordingly
 * Compile and profile the new SW/HW project
-* Run DSE on the HW function to find the best pipeline solution
+* Run DSE in the analysis tool on the HW function to find the best pipeline solution
