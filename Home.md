@@ -1,4 +1,4 @@
-![Generic Development Process](images/development_process.png)
+![Generic Development Process](images/development-process.png)
 
 Contents:
 * [Analysis Utility](Analysis-Utility)
