@@ -1,4 +1,4 @@
-Requirements:
+# Requirements:
 * Qt5.9 with charts and serialport
 * libusb-1.0
 * clang (tested with v4.0, v5.0 and v6.0)
@@ -13,7 +13,7 @@ Requirements are met on Ubuntu 16.04 with the following:
 * sudo apt install build-essential libusb-1.0-0-dev clang-5.0 libclang-5.0-dev
 * Install Qt5.9 from the [Qt homepage](https://www.qt.io/download)
 
-Instructions:
+# Instructions:
 1. Enter the analysis_utility directory
 2. Edit the Makefile so that the variables at the top correspond to your environment
 3. `make`
