@@ -22,3 +22,9 @@ The TULIPP toolchain is called STHEM - an acronym for *Supporting uTilities for 
   * [Analysis Utility](Analysis-Utility)
   * [Power Measurement Utility](Power-Measurement-Utility)
 * [Tutorial](Tutorial)
+
+# Using STHEM for Research
+
+If your use of STHEM results in a publication, we would appreciate that you acknowledge this by citing our ARC'18 paper:
+
+*"Supporting Utilities for Heterogeneous Embedded Image Processing Platforms (STHEM): An Overview"*, Ahmad Sadek, Ananya Muddukrishna, Lester Kalms, Asbjørn Djupdal, Ariel Podlubne, Diana Goehringer and Magnus Jahre, *In Proc. of the International Symposium on Applied Reconfigurable Computing (ARC)*, 2018.
