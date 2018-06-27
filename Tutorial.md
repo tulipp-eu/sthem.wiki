@@ -45,7 +45,7 @@ Press "Make bin".  After completion, you will see the CFG visualised in the cent
 
 ![Lynsyn connected](images/lynsyn_connected_explained.svg.png)
 
-The PMU must be connected before we can create a profile.  See the figure above.  Connect the JTAG out port to the target device and connect a Xilinx JTAG debugger to the JTAG in port.  Connect the PMU to the computer running the analysis utility using a standard USB cable.
+The PMU must be connected before we can create a profile.  See the figure above.  Connect the JTAG_out port to the target device and connect a Xilinx JTAG debugger to the JTAG_in port.  Connect the PMU to the computer running the analysis utility using a standard USB cable.
 
 This is sufficient if only a run-time profile is necessary.  If a power or energy profile is required, the power supplies that are to be measured must be routed through the current sensors on the board.  Connect the power supply to be measured to one of the inputs on the screw terminal block and connect the corresponding output of the screw terminal block to the target device power input.
 
