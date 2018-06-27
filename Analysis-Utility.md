@@ -24,9 +24,9 @@ fit together:
 
 # Contents
 
-[[Build Instructions]]
-[[Project Creation]]
-[[CFG Analysis]]
-[[Profiling]]
-[[Automatic Design Space Exploration]]
+* [[Build Instructions]]
+* [[Project Creation]]
+* [[CFG Analysis]]
+* [[Profiling]]
+* [[Automatic Design Space Exploration]]
 
