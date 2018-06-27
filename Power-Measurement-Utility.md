@@ -1,6 +1,6 @@
 ![PMU board](images/lynsyn.jpg)
 
-The extended PMU (see the figure above) is a device designed to measure current for up to 7 different components at the same time, in addition to sample the program counters (PC) of the board under investigation.  
+The PMU (see the figure above) is a device designed to measure current for up to 7 different components at the same time, in addition to sample the program counters (PC) of the board under investigation.  
 
 * 7 current sensors
 
@@ -11,6 +11,8 @@ The extended PMU (see the figure above) is a device designed to measure current 
 * USB connection to the host computer
 
 * The board has a JTAG switch that can programmatically switch between the internal JTAG controller and an external JTAG device
+
+The PMU is controlled through SW running on a host PC.  The [[Analysis-Utility]] can be used for this.  Alternatively, a custom program can be written to communicate with the PMU using the [[USB protocol|HW Description]].
 
 # Contents
 
