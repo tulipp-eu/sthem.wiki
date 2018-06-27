@@ -12,7 +12,7 @@ The PMU (see the figure above) is a device designed to measure current for up to
 
 * The board has a JTAG switch that can programmatically switch between the internal JTAG controller and an external JTAG device
 
-The PMU is controlled through SW running on a host PC.  The [[Analysis-Utility]] can be used for this.  Alternatively, a custom program can be written to communicate with the PMU using the [[USB protocol|Firmware Description]].
+The PMU is controlled through SW running on a host PC.  The [[Analysis Utility]] can be used for this.  Alternatively, a custom program can be written to communicate with the PMU using the [[USB protocol|Firmware Description]].
 
 # Contents
 
