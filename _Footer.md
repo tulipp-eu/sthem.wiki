@@ -1,2 +1,2 @@
-![TULIPP EU Project1](images/tulipp.png|width=50)
-<img src="images/tulipp.png" width="48">
+<img src="images/tulipp.png" height="48">
+<img src="images/ntnu.png" height="48">
