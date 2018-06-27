@@ -1,4 +1,4 @@
-# The-TULIPP-Toolchain: STHEM
+# The TULIPP Toolchain: STHEM
 
 High-productivity development of low-power image processing applications on reconfigurable platforms requires mature tool support.
 The purpose of the tools is to help the developer focus on core application development by automating recurring, but critical, tasks such as performance instrumentation, design space exploration and vendor tool configuration.
