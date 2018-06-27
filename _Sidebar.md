@@ -1,4 +1,4 @@
-* [[Home]]
+* [[The-TULIPP-Toolchain%3A-STHEM]]
 * [[Analysis Utility]]
   * [[Build Instructions]]
   * [[Project Creation]]
