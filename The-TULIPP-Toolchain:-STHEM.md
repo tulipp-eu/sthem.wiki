@@ -9,10 +9,10 @@ At a high-level, STHEM contains two types of tool packages:
 
 * *Utilities*:  Utilities are smaller tool packages provided by the TULIPP project that are designed to resolve limitations that hamper developer productivity on a particular platform instance. To facilitate reuse across platform instances, the utilities are designed to be as independent of the VT as possible and are often stand-alone.  A utility may consist of a single hardware or software tool, or a collection of several tools working together to provide a certain functionality. 
 
-[[Development Process]]
-
 # Contents
 
-* [Analysis Utility](Analysis-Utility)
-* [Power Measurement Utility](Power-Measurement-Utility)
+* [[Development Process]]
+* Utilities:
+  * [Analysis Utility](Analysis-Utility)
+  * [Power Measurement Utility](Power-Measurement-Utility)
 * [Tutorial](Tutorial)
