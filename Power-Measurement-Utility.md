@@ -12,11 +12,6 @@ The extended PMU (see the figure above) is a device designed to measure current 
 
 * The board has a JTAG switch that can programmatically switch between the internal JTAG controller and an external JTAG device
 
-![PMU overview](images/lynsyn_overview.png)
-
-The figure above shows an overview of the PMU and how it is communicating with different connected devices.  The dotted box represents the PMU.  As can be seen, power supply wires are routed through the current sensors and the PMU is connected to the JTAG port of the device under investigation.  A USB connection to the host computer is used for sending commands from the analysis utility to the PMU and for sending measurement data from the PMU to the analysis utility.
-
-
 # Main Features
 
 ## Sampling Mode
