@@ -12,6 +12,8 @@ The extended PMU (see the figure above) is a device designed to measure current 
 
 * The board has a JTAG switch that can programmatically switch between the internal JTAG controller and an external JTAG device
 
+Contents:
+
 * [[PMU Overview]]
 * [[Build and Installation]]
 * [[HW Description]]
