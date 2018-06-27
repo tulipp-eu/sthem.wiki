@@ -16,8 +16,8 @@ The TULIPP toolchain is called STHEM - an acronym for *Supporting uTilities for 
 
 * [[Development Process]]
 * Vendor Tools:
-  * [Xilinx SDSoC 2017.4](https://www.xilinx.com/products/design-tools/software-zone/sdsoc.html)
-  * [HIPPEROS](http://www.hipperos.com/)
+  * [Xilinx SDSoC 2017.4](https://www.xilinx.com/products/design-tools/software-zone/sdsoc.html) (external link)
+  * [HIPPEROS](http://www.hipperos.com/) (external link)
 * Utilities:
   * [Analysis Utility](Analysis-Utility)
   * [Power Measurement Utility](Power-Measurement-Utility)
