@@ -1,3 +1,7 @@
+# Schematic
+
+[Schematic](https://github.com/tulipp-eu/sthem/blob/master/power_measurement_utility/pcb/lynsyn_schematic.pdf)
+
 # Current Sensors
 
 | Shunt size (Rs) | Current range |
