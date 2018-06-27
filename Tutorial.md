@@ -21,7 +21,7 @@ The most important things to configure are:
 * Build - tulipp_source_tool: Name (possibly with full path) of the
   command line tool
 
-* Build - Assembler and linker paths: Path to assembler and linkers used for Zynq and Zynq Ultrascale+ targets
+* Build - Assembler and linker: Assemblers and linkers used for Zynq and Zynq Ultrascale+ targets
 
 When this is done, the "File->Open SDSoC project" menu will be populated with all the SDSoC projects on your computer.
 
