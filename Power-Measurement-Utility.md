@@ -16,7 +16,6 @@ The extended PMU (see the figure above) is a device designed to measure current 
 
 The figure above shows an overview of the PMU and how it is communicating with different connected devices.  The dotted box represents the PMU.  As can be seen, power supply wires are routed through the current sensors and the PMU is connected to the JTAG port of the device under investigation.  A USB connection to the host computer is used for sending commands from the analysis utility to the PMU and for sending measurement data from the PMU to the analysis utility.
 
-[[Build and Installation]]
 
 # Main Features
 
@@ -50,7 +49,7 @@ This is illustrated in the figure above.  The PMU is connected to the JTAG port 
 
 The purpose of this is to enable the analysis utility to choose to control the target device using either the simpler PMU JTAG controller or the much more feature complete standard Xilinx JTAG debugger.  When the analysis utility (or the developer) needs advanced debugger functionality, the standard JTAG debugger is switched in.  A typical situation is when uploading binaries to the target, or when the developer needs to debug the target with GDB.  When in sampling mode and speed and accuracy is needed, the PMU's JTAG core is switched in.
 
-* [[Current Sensors]]
+* [[Build and Installation]]
 * [[HW Description]]
 * [[Firmware Description]]
 * [[Calibration]]
