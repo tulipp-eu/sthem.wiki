@@ -1,1 +1,1 @@
-TULIPP EU Project
+STHEM, TULIPP EU Project
