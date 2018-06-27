@@ -1,5 +1,3 @@
-# Overview
-
 ![PMU board](images/lynsyn.jpg)
 
 The extended PMU (see the figure above) is a device designed to measure current for up to 7 different components at the same time, in addition to sample the program counters (PC) of the board under investigation.  
@@ -18,42 +16,7 @@ The extended PMU (see the figure above) is a device designed to measure current 
 
 The figure above shows an overview of the PMU and how it is communicating with different connected devices.  The dotted box represents the PMU.  As can be seen, power supply wires are routed through the current sensors and the PMU is connected to the JTAG port of the device under investigation.  A USB connection to the host computer is used for sending commands from the analysis utility to the PMU and for sending measurement data from the PMU to the analysis utility.
 
-# Build and Installation
-
-## HW Installation
-
-1. Go to the power_measurement_utility directory
-2. `sudo make install_hw`
-
-## Compiling Firmware and Support SW
-
-This is not necessary, unless you want to change the firmware. 
-
-Requirements:
-* SiLabs gecko SDK (get it by installing SimplicityStudio)
-* Xilinx FPGA development tools with support for Artix devices
-* libusb-1.0 (sudo apt-get install libusb-1.0-0-dev)
-
-Instructions:
-1. Go to the power_measurement_utility directory
-2. Edit the Makefile such that SDK points to your gecko SDK directory
-3. `make`
-
-The resulting binaries are put in `analysis_utility/bin`.
-
-## Running the Test and Calibration Program
-
-The test and calibration program is used to flash the firmware (both MCU and FPGA) to the board and run some board test and calibration procedures.
-
-Requirements:
-* Xilinx FPGA development tools in the path.  Tested with SDSoC 2017.2. 
-* Xilinx USB cable (or compatible device)
-* SiLabs Simplicity Commander in the path.  https://www.silabs.com/products/mcu/programming-options
-* EFM32 development board capabale of programming external devices
-* JTAG cable (Xilinx 14 pin)
-
-Instructions:
-1. Run the bin/lynsyn_tester binary and follow the on-screen instructions
+[[Build and Installation]]
 
 # Main Features
 
