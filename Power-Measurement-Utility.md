@@ -52,6 +52,7 @@ The purpose of this is to enable the analysis utility to choose to control the t
 
 [[Current Sensors]]
 
+[[HW Description]]
 
 # USB Communication Protocol
 
