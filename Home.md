@@ -8,9 +8,9 @@ High-productivity development of low-power image processing applications on reco
 
 The TULIPP toolchain is called STHEM - an acronym for *Supporting uTilities for Heterogeneous EMbedded image processing platforms*.  At a high-level, STHEM contains two types of tool packages:
 
-* *Vendor Tools (VTs)*: VTs are existing, industry-grade tool packages that are critical to enable the generic development process on a particular platform instance, and they are commonly supplied by platform vendors or third-party companies. In the TULIPP-PI1 instance, examples of VT are the Xilinx SDSoC development environment and the HIPPEROS real-time operating system. VT are commonly large and complex, and it is both infeasible and inefficient to not use them when they are available.
+* *Vendor Tools (VTs)*: VTs are existing, industry-grade tool packages that are critical to enable the generic development process on a particular platform instance, and they are commonly supplied by platform vendors or third-party companies. 
 
-* *Utilities*:  Utilities are smaller tool packages provided by the TULIPP project that are designed to resolve limitations that hamper developer productivity on a particular platform instance. To facilitate reuse across platform instances, the utilities are designed to be as independent of the VT as possible and are often stand-alone.  A utility may consist of a single hardware or software tool, or a collection of several tools working together to provide a certain functionality. 
+* *Utilities*:  Utilities are smaller tool packages provided by the TULIPP project that are designed to resolve limitations in, or provide improvements to, existing VTs, especially with focus on development of energy efficient embedded image processing applications. 
 
 # Contents
 
