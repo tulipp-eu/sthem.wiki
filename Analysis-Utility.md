@@ -1,5 +1,3 @@
-# Overview
-
 The analysis utility is designed to help developers of embedded vision systems improve the quality of their software and HLS code.  
 
 The analysis utility has three main features:
@@ -10,6 +8,8 @@ The analysis utility has three main features:
 
 * The last major feature of the analysis utility is the automatic DSE component.  In the current version, the DSE component enables the developer to automatically search through different variants of the HLS parts of the system and present the best solution to the developer.
 
+# Contents
+
 [[Build Instructions]]
 
 [[CFG Analysis]]
@@ -18,13 +18,7 @@ The analysis utility has three main features:
 
 [[Automatic Design Space Exploration]]
 
-# Project Creation
-
-The analysis tool is designed to integrate nicely with SDSoC.  See the [[Tutorial]] for an example on how to open an SDSoC project.
-
-In addition, the analysis tool supports creating custom, or stand-alone, projects where SDSoC is not used.  When creating a custom project, all parameters otherwise read from the SDSoC project file must now be specified manually in the "File->Project settings" dialogue in order.
-
-The profiler can also be run on a custom project without compiling the project through the analysis tool.  In that case, a custom elf file (compiled elsewhere) must be provided in the "File->Project settings->Profiler" dialogue. 
+[[Project Creation]]
 
 # Intended Workflow
 
