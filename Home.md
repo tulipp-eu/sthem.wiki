@@ -1,3 +1,5 @@
+![Generic Development Process](images/development_process.png)
+
 Contents:
 * [Analysis Utility](Analysis-Utility)
 * [Power Measurement Utility](Power-Measurement-Utility)
