@@ -1,3 +1,8 @@
 * [[Analysis Utility]]
+** [[Build Instructions]]
+** [[Project Creation]]
+** [[CFG Analysis]]
+** [[Profiling]]
+** [[Automatic Design Space Exploration]]
 * [[Power Measurement Utility]]
 * [[Tutorial]]
