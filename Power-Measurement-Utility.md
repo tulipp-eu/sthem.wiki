@@ -23,7 +23,7 @@ The figure above shows an overview of the PMU and how it is communicating with d
 ## HW Installation
 
 1. Go to the power_measurement_utility directory
-2. sudo make install_hw
+2. `sudo make install_hw`
 
 ## Compiling Firmware and Support SW
 
@@ -37,9 +37,9 @@ Requirements:
 Instructions:
 1. Go to the power_measurement_utility directory
 2. Edit the Makefile such that SDK points to your gecko SDK directory
-3. make
+3. `make`
 
-The resulting binaries are put in analysis_utility/bin.
+The resulting binaries are put in `analysis_utility/bin`.
 
 ## Running the Test and Calibration Program
 

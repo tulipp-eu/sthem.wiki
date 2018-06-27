@@ -30,9 +30,9 @@ Requirements are met on Ubuntu 16.04 with the following:
 Instructions:
 1. Enter the analysis_utility directory
 2. Edit the Makefile so that the variables at the top correspond to your environment
-3. make
+3. `make`
 
-The resulting binaries are put in analysis_utility/bin.  bin/analysis_tool is the main tool and frontend to all other tools. 
+The resulting binaries are put in `analysis_utility/bin`.  `analysis_tool` is the main executable and frontend to all other tools. 
 
 # CFG Analysis
 
