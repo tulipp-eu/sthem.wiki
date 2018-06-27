@@ -1,1 +1,1 @@
-![TULIPP EU Project1](images/tulipp.png | width=50)
+![TULIPP EU Project1](images/tulipp.png|width=50)
