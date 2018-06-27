@@ -10,6 +10,8 @@ The analysis utility has three main features:
 
 * The last major feature of the analysis utility is the automatic DSE component.  In the current version, the DSE component enables the developer to automatically search through different variants of the HLS parts of the system and present the best solution to the developer.
 
+[Build Instructions]
+
 # Build Instructions
 
 Requirements:
