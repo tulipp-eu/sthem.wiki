@@ -13,3 +13,4 @@
   * [[Firmware Description]]
   * [[Calibration]]
 * [[Tutorial]]
+* [[Version History]]
