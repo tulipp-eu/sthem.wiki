@@ -3,7 +3,7 @@
   * Support for SDSoC 2017.4
   * Better automatic detection of SDSoC environment
 * PMU
-  * Fixed issue 1
+  * Fixed [issue 1](https://github.com/tulipp-eu/sthem/issues/1)
 
 # 1.0
 * First public release.
