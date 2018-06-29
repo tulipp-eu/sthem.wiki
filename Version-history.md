@@ -1,4 +1,6 @@
 # Current development version
+
+# V1.1
 * Analysis Utility
   * Support for SDSoC 2017.4
   * Better automatic detection of SDSoC environment
@@ -7,7 +9,7 @@
   * Fixed [issue 1](https://github.com/tulipp-eu/sthem/issues/1)
   * Fixed [issue 2](https://github.com/tulipp-eu/sthem/issues/2)
 
-# 1.0
+# V1.0
 * First public release.
 * Analysis Utility
   * Support for SDSoC 2016.2 and 2017.2
