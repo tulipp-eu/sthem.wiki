@@ -6,9 +6,7 @@ Open the analysis utility.  If this is the first time, it must be configured bef
 
 The most important things to configure are:
 
-* Main - SDSoC directory: Where you have installed SDSoC
 * Main - Workspace: Your local SDSoC workspace
-* Main - SDSoC version: The version of your SDSoC installation
 
 * Build - clang: Name (possibly with full path) of clang executable
 * Build - clang++: Name (possibly with full path) of clang++ executable
