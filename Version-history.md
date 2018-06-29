@@ -1,5 +1,5 @@
 # Current Development Version
-* Currently no changes
+* No changes
 
 # V1.1
 * Analysis Utility
