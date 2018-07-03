@@ -1,5 +1,7 @@
 # Current Development Version
-* No changes
+* PMU
+  * Performance improvement
+  * Added support for triggering sampling through GPIO
 
 # V1.1
 * Analysis Utility
