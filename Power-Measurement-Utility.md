@@ -14,7 +14,6 @@ The PMU (see the figure above) is a device designed to measure current for up to
 
 The PMU is controlled using SW running on a host PC.  The [[Analysis Utility]] can be used for this (see the [[Tutorial]] for getting started).  Alternatively, a custom program can be written to communicate with the PMU using libusb (see [[USB protocol description|Firmware Description]]).
 
-
 # Contents
 
 * [[PMU Overview]]
