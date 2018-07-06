@@ -2,7 +2,9 @@ This section presents a short tutorial on how to perform energy profiling on an 
 
 # Preparations
 
-To follow this tutorial, the analysis utility must first be built (see [[Build Instructions]]).  
+To follow this tutorial, the analysis utility must first be built (see [[Build Instructions]]). 
+
+The Lynsyn hardware must also be installed (see HW Installation section under [[PMU Build and Installation|Build and Installation]]). 
 
 In addition, SDSoC must be available and in the path.  This is typically done by sourcing the Xilinx settings file in the same terminal as you later will use to run the analysis tool.  The exact syntax depends on your SDSoC installation but is probably done like this:
 
