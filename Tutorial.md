@@ -29,6 +29,8 @@ The most important things to configure are:
 
 * Build - Assembler and linker: Assemblers and linkers used for Zynq and Zynq Ultrascale+ targets
 
+Make sure that all the command line tools you provided above are available and working. If you did not specify full path, the command line tools must be available in the shell command search path. 
+
 When this is done, the "File->Open SDSoC project" menu will be populated with all the SDSoC projects on your computer.
 
 # Project Creation and Configuration
