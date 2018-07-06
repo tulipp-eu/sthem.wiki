@@ -1,5 +1,13 @@
 This section presents a short tutorial on how to perform energy profiling on an SDSoC project.  Note that not all the functionality of the analysis utility will be covered in this tutorial, but it will be enough to get started.
 
+# Preparations
+
+To follow this tutorial, the analysis utility must first be built (see [[Build-Instructions]]).  
+
+In addition, SDSoC must be available and in the path.  This is typically done by sourcing the Xilinx settings file in the same terminal as you later will use to run the analysis tool.  The exact syntax depends on your SDSoC installation but is probably done like this:
+
+`$ . /opt/Xilinx/SDx/2017.4/settings64.sh`
+
 # Tool Configuration
 
 Open the analysis utility.  It must be configured before it can be used if this is the first time.  Open the "File->Settings" dialogue and make sure the configuration corresponds to your system.
