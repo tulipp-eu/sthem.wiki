@@ -2,7 +2,7 @@ This section presents a short tutorial on how to perform energy profiling on an 
 
 # Tool Configuration
 
-Open the analysis utility.  If this is the first time, it must be configured before it can be used.  Open the "File->Settings" dialogue and make sure the configuration corresponds to your system.
+Open the analysis utility.  It must be configured before it can be used if this is the first time.  Open the "File->Settings" dialogue and make sure the configuration corresponds to your system.
 
 The most important things to configure are:
 
