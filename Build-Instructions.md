@@ -12,6 +12,7 @@ Requirements are met on Ubuntu 17.10 with the following command:
 Requirements are met on Ubuntu 16.04 with the following:
 * sudo apt install build-essential libusb-1.0-0-dev clang-5.0 libclang-5.0-dev
 * Install Qt5.9 from the [Qt homepage](https://www.qt.io/download)
+  * Remember to also get the charts module
 
 # Instructions:
 1. Enter the analysis_utility directory
