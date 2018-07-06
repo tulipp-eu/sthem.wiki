@@ -63,7 +63,7 @@ The profiler is configured in the "File->Project settings" dialogue.  In the pro
 
 # Running the Profiler
 
-The profiler can now be run.  The profiler will measure the entire application on the target, so make sure the application actually exits from main().
+The profiler can now be run.  The profiler will measure the entire application on the target, so make sure the application actually exits from main(). If not, the profiler will never complete. 
 
 Click the "Profile" button on the build toolbar and wait until completion.
 
