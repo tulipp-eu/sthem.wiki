@@ -21,11 +21,11 @@ The most important things to configure are:
 * Build - llc: Name (possibly with full path) of llc executable
 
 * Build - llvm_ir_parser: Name (possibly with full path) of the
-  command line tool.  This must be built using the same LLVM version
+  command line tool built as part of the analysis utility (see the analysis_utility/bin directory).  This must be built using the same LLVM version
   as the clang+llvm binaries above.
 
 * Build - tulipp_source_tool: Name (possibly with full path) of the
-  command line tool
+  command line tool built as part of the analysis utility (see the analysis_utility/bin directory)
 
 * Build - Assembler and linker: Assemblers and linkers used for Zynq and Zynq Ultrascale+ targets
 
