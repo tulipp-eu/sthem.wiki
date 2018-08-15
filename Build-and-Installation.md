@@ -1,11 +1,13 @@
 # HW Installation
 
+This step is all that is needed if you want to use the PMU.
+
 1. Go to the power_measurement_utility directory
 2. `sudo make install_hw`
 
 # Compiling Firmware and Support SW
 
-This is not necessary, unless you want to change the firmware. 
+This step is needed if you want to develop firmware for the PMU. 
 
 Requirements:
 * SiLabs gecko SDK (get it by installing SimplicityStudio)
