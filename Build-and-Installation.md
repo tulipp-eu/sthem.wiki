@@ -1,6 +1,6 @@
 # HW Installation
 
-This step is all that is needed if you want to use the PMU.
+This step is all that is needed for using the PMU.
 
 1. Go to the power_measurement_utility directory
 2. `sudo make install_hw`
