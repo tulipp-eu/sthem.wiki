@@ -16,6 +16,8 @@ The figure above shows how profile data can be overlayed on the CFG visualisatio
 
 Showing profile data in the CFG view highlights how hot different parts of the program structure are.  However, it gives no temporal information.  Different parts of the program are active at different times, and this information is lost in the CFG view.  A Gantt-like graph is available which provides this information.  This is shown in the figure above.  Here the power graph is shown at the top visualising how the power profile changes over time.  Under the power graph there are horizontal bars showing which parts of the program are active at any point in time.
 
+You can look at a subset of the timeline by clicking and dragging the left mouse button.  Use the right mouse button to restore to a full view of the profile.  Ctrl++ and Ctrl+- (or Ctrl+scrollwheel) changes the size of the display.
+
 # Table Profile View
 
 ![Table Profile](images/table.png)
