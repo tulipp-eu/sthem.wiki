@@ -1,5 +1,5 @@
 # Requirements:
-* Qt5 (tested with 5.9 and 5.10) with charts
+* Qt5 (tested with 5.9 and 5.10) with charts and sqlite support
 * libusb-1.0
 * clang (tested with v4.0, v5.0 and v6.0)
 
