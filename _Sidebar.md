@@ -6,6 +6,7 @@
   * [[CFG Analysis]]
   * [[Profiling]]
   * [[Automatic Design Space Exploration]]
+  * [[Firmware Upgrade]]
 * [[Power Measurement Utility]]
   * [[PMU Overview]]
   * [[Build and Installation]]
