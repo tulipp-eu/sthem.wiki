@@ -1,5 +1,7 @@
 This wiki documents the STHEM utilities found in the [STHEM GitHub repository](https://github.com/tulipp-eu/sthem). STHEM has been developed within the [TULIPP EU Project](http://www.tulipp.eu).
 
+For a quick start, jump to the [[Tutorial]] which will guide you through the most important aspects of the STHEM toolchain. 
+
 The TULIPP project focuses on making the process of developing embedded image processing systems more efficient. These systems often include conflicting goals, such as high performance and low energy consumption.  They frequently use heterogeneous processing resources to meet the requirements, and they can be quite complex to design.  The TULIPP project aims to provide tools, reference platforms, example applications and guidelines to aid the designers of these kinds of systems.
 
 # The TULIPP Toolchain: STHEM
