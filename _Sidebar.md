@@ -1,7 +1,7 @@
 * [[Home]]
 * [[The Generic Development Process]]
 * [[Analysis Utility]]
-  * [[Build Instructions]]
+  * [[Analysis Tool - Build and Installation]]
   * [[Project Creation]]
   * [[CFG Analysis]]
   * [[Profiling]]
