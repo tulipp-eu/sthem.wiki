@@ -2,7 +2,7 @@ This section presents a short tutorial on how to perform energy profiling on an 
 
 # Preparations
 
-To follow this tutorial, the analysis utility must first be built (see [[Analysis Utility - Build and Installation]]). 
+To follow this tutorial, the analysis utility must first be built (see [[Analysis Tool - Build and Installation]]). 
 
 The Lynsyn hardware must also be installed (see HW Installation section under [[PMU Build and Installation|Build and Installation]]). 
 
