@@ -8,7 +8,7 @@ The Lynsyn hardware must also be installed (see HW Installation section under [[
 
 In addition, SDSoC must be available and in the path.  This is typically done by sourcing the Xilinx settings file in the same terminal as you later will use to run the analysis tool.  The exact syntax depends on your SDSoC installation but is probably done like this:
 
-`$ . /opt/Xilinx/SDx/2017.4/settings64.sh`
+`$ . /opt/Xilinx/SDx/2018.2/settings64.sh`
 
 # Tool Configuration
 
