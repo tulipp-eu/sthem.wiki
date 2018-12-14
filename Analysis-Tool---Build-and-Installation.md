@@ -4,7 +4,7 @@
 * llvm and clang (tested with v4.0, v5.0 and v6.0)
 
 Requirements are met on Ubuntu 18.04 with the following command:
-* sudo apt install build-essential qt5-default libqt5charts5-dev libqt5sql5 libqt5sql5-sqlite libusb-1.0-0-dev llvm-6.0 and llvm-6.0-dev clang-6.0 libclang-6.0-dev
+* sudo apt install build-essential qt5-default libqt5charts5-dev libqt5sql5 libqt5sql5-sqlite libusb-1.0-0-dev llvm-6.0 and llvm-6.0-dev clang-6.0 libclang-6.0-dev clang
 
 Requirements are met on Ubuntu 17.10 with the following command:
 * sudo apt install build-essential qt5-default libqt5charts5-dev libqt5sql5 libqt5sql5-sqlite libusb-1.0-0-dev llvm-5.0 and llvm-5.0-dev clang-5.0 libclang-5.0-dev
