@@ -12,6 +12,8 @@ In addition, SDSoC must be available and in the path.  This is typically done by
 
 `$ . /opt/Xilinx/SDx/2018.2/settings64.sh`
 
+Note that you need to do this every time you start a new terminal where you want to use STHEM and/or the Xilinx tools. 
+
 # Tool Configuration
 
 Open the analysis utility.  It must be configured before it can be used if this is the first time.  Open the "File->Settings" dialogue and make sure the configuration corresponds to your system.
