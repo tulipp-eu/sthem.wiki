@@ -4,7 +4,7 @@ This section presents a short tutorial on how to perform energy profiling on an 
 
 To follow this tutorial, the analysis utility must be built and installed and the PMU must be installed.  This can all be done with the install.sh script found in the sthem directory:
 
-$ ./install.sh
+`$ ./install.sh`
 
 If you want to build and install the tools manually, read [[Analysis Tool - Build and Installation]] and [[PMU - Build and Installation|Build and Installation]]. 
 
