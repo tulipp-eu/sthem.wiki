@@ -20,7 +20,7 @@ Open the analysis utility.  It must be configured before it can be used if this 
 
 The most important thing to configure is:
 
-* Main - Workspace: Your local SDSoC workspace
+* Main - Workspace: Your local SDSoC workspace directory
 
 In addition, make sure the following also are correct for your system:
 
