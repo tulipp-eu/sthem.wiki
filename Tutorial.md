@@ -64,11 +64,11 @@ This is sufficient if only a run-time profile is necessary.  If a power or energ
 
 # Configuring the Profiler
 
-The profiler is configured in the "File->Project settings" dialogue.  In the profiler page you can configure the profiler and enter the specifics of your PMU and target device.  This must be done prior to running the profiler. 
+The profiler is configured in the "File->Project settings" dialogue.  In the profiler page you can configure the profiler and enter the specifics of your PMU and target device.  This must be done prior to running the profiler.
 
 # Running the Profiler
 
-The profiler can now be run.  The profiler will measure the entire application on the target, so make sure the application actually exits from main(). If not, the profiler will never complete. 
+The profiler can now be run.  If you left the project settings untouched, the default values will make the profiler measure the entire application on the target, so make sure the application actually exits from main(). If not, the profiler will never complete. 
 
 Click the "Profile" button on the build toolbar and wait until completion.
 
