@@ -19,4 +19,4 @@ Requirements are met on Ubuntu 16.04 with the following:
 2. Edit the Makefile so that the variables at the top correspond to your environment
 3. `make`
 
-The resulting binaries are put in `analysis_utility/bin`.  `analysis_tool` is the main executable and frontend to all other tools.  You should put analysis_utility/bin in the path. 
+The resulting binaries are put in `analysis_utility/bin`.  `analysis_tool` is the main executable and frontend to all other tools.  You should put `analysis_utility/bin` in the path. 
