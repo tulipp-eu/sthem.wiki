@@ -1,24 +1,3 @@
+The PMU firmware can be upgraded through the analysis utility.  This can be done with the "Help->Upgrade PMU Firmware" menu choice.  A file dialogue will open where you can choose a PMU firmware binary file.  
 
-This section expresses a guideline on how to upgrade firmware. It contains two parts, first for using in production stage and second for
-upgrading by user.
-
-# Production Phase
-
-**first time programing :**
-* Follow [[Build and Installation]] for compiling Firmware
-* Run the `bin/lynsyn_tester binary` and follow the on-screen instructions (select only MCU flashing)
-
-**new version release:** 
-* For applying some changes in Analysis Utility go to `/analysis_utility/analysis_tool/src/project/pmu.cpp` and add new software version and file crc to firmwarCRC array then Go to the analysis_utility directory and make.
-* Release new lynsyn_main.bin and analysis_utility software.
-
-
-# User phase
-
-**Analysis Utility**
-* Follow [[Build Instructions]] for comiling Analysis Utility application
-* Run the `bin/analysis_tool` 
-* open `help->Update`
-* Select binary file for upgrading(lynsyn_main.bin)
-
-
+Note that the analysis tool will only accept known firmware files.  If the firmware checksum is unknown, the firmware will not be upgraded.  If you have received an official PMU firmware file and the analysis tool does not accept it, please upgrade the analysis tool first.  If the firmware binary is unofficial, please use the lynsyn_tester program to upgrade the PMU. 
