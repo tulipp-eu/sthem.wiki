@@ -6,7 +6,7 @@ The PMU (see the figure above) is a device designed to measure current for up to
 
 * Non-intrusive sampling of PC from all cores through JTAG, correlated with the current measurements
 
-* 10k measurements per second
+* Up to 10k measurements per second
 
 * USB connection to the host computer
 
