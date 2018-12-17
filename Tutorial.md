@@ -18,21 +18,20 @@ Note that you need to do this every time you start a new terminal where you want
 
 Open the analysis utility.  It must be configured before it can be used if this is the first time.  Open the "File->Settings" dialogue and make sure the configuration corresponds to your system.
 
-The most important things to configure are:
+The most important thing to configure is:
 
 * Main - Workspace: Your local SDSoC workspace
+
+In addition, make sure the following also are correct for your system:
 
 * Build - clang: Name (possibly with full path) of clang executable
 * Build - clang++: Name (possibly with full path) of clang++ executable
 * Build - llc: Name (possibly with full path) of llc executable
-
 * Build - llvm_ir_parser: Name (possibly with full path) of the
   command line tool built as part of the analysis utility (see the analysis_utility/bin directory).  This must be built using the same LLVM version
   as the clang+llvm binaries above.
-
 * Build - tulipp_source_tool: Name (possibly with full path) of the
   command line tool built as part of the analysis utility (see the analysis_utility/bin directory)
-
 * Build - Assembler and linker: Assemblers and linkers used for Zynq and Zynq Ultrascale+ targets
 
 Make sure that all the command line tools you provided above are available and working. If you did not specify full path, the command line tools must be available in the shell command search path. 
