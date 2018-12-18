@@ -1,5 +1,7 @@
 This section presents a short tutorial on how to perform energy profiling on an SDSoC project.  Note that not all the functionality of the analysis utility will be covered in this tutorial, but it will be enough to get started.
 
+Part of this tutorial will use the Linux command line.  Deep knowledge about the command line is not necessary, but you will have to know how to open the command line terminal in your Linux system, how to navigate through the file system and how to execute scripts and commands. 
+
 # Preparations
 
 To follow this tutorial, the analysis utility must be built and installed and the PMU must be installed.  This can all be done with the install.sh script found in the sthem directory.  Execute it like this:
