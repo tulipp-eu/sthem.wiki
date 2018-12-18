@@ -1,7 +1,7 @@
 # Requirements:
 * Qt5 (tested with 5.9 and 5.10) with charts and sqlite support
 * libusb-1.0
-* llvm and clang (tested with v4.0, v5.0 and v6.0)
+* llvm and clang (tested with v4.0, v5.0, v6.0 and v7.0)
 
 Requirements are met on Ubuntu 18.10, 18.04 and 17.10 with the following command:
 * sudo apt install build-essential qt5-default libqt5charts5-dev libqt5sql5 libqt5sql5-sqlite libusb-1.0-0-dev llvm llvm-dev clang libclang-dev
