@@ -7,7 +7,7 @@ Requirements are met on Ubuntu 18.10, 18.04 and 17.10 with the following command
 * sudo apt install build-essential qt5-default libqt5charts5-dev libqt5sql5 libqt5sql5-sqlite libusb-1.0-0-dev llvm llvm-dev clang libclang-dev
 
 Requirements are met on Ubuntu 16.04 with the following:
-* sudo apt install build-essential libusb-1.0-0-dev llvm-5.0 llvm-5.0-dev clang-5.0 libclang-5.0-dev
+* sudo apt install build-essential libusb-1.0-0-dev llvm llvm-dev clang libclang-dev
 * Install Qt5.9 from the [Qt homepage](https://www.qt.io/download)
   * Remember to also get the charts and sql (with sqlite) modules
 
