@@ -1,7 +1,33 @@
 # Current Development Version
+* Analysis Utility
+  * Bugfixes
+  * FW upgrade support
+  * Support SDSoC 2018.2
+  * Compiler wrapper to be used when integrating into an external build system
+* PMU
+  * Bugfixes
+  * Two point calibration
+  * USB firmware upgrade
+
+# V1.3
+* Analysis Utility
+  * Bugfixes
+* PMU
+  * Frame support
+  * Bugfixes
+
+# V1.2
+* Analysis Utility
+  * Bugfixes
+  * SQL database for measurements
+  * Controllable from the command line
+  * Instrumentation (functioncall / loopcount)
 * PMU
   * Performance improvement
   * Added support for triggering sampling through GPIO
+  * Profile without PC sampling
+  * Profile without breakpoints
+  * I2C sampling
 
 # V1.1
 * Analysis Utility
