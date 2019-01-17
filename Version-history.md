@@ -1,4 +1,9 @@
-# Current Development Version
+# V1.5
+* Analysis Utility
+  * Bugfixes
+  * Better custom project support
+* PMU
+  * Added support for ZU4-EV
 
 # V1.4
 * Analysis Utility
