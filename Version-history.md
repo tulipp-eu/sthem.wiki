@@ -1,3 +1,7 @@
+# Current development version
+* Analysis Utility
+  * Bugfixes
+
 # V1.5
 * Analysis Utility
   * Bugfixes
