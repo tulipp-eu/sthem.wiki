@@ -1,6 +1,7 @@
 # Current development version
 * Analysis Utility
   * Bugfixes
+  * Added support for -files (splitting HW functions over several files)
 
 # V1.5
 * Analysis Utility
