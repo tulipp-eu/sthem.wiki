@@ -2,6 +2,7 @@
 * Analysis Utility
   * Bugfixes
   * Added support for -files (splitting HW functions over several files)
+  * Added support for exporting measurements to a CSV file
 
 # V1.5
 * Analysis Utility
