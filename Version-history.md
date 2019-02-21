@@ -3,6 +3,9 @@
   * Bugfixes
   * Added support for -files (splitting HW functions over several files)
   * Added support for exporting measurements to a CSV file
+* PMU
+  * Autodetecting target board configuration
+  * Receives idcode/irlen values over USB
 
 # V1.5
 * Analysis Utility
