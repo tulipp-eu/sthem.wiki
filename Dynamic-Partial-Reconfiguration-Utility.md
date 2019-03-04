@@ -67,7 +67,7 @@ Figure 1 AutoDPR user interface
 **Fig. 1:** Image caption
 ]
 
-
+]
 
 ## The first field (Main Module Name) (MM):
 
