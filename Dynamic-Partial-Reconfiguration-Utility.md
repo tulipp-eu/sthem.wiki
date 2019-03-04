@@ -61,7 +61,7 @@ Figure 1 AutoDPR user interface
 
 .center[
 
-![My image](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
+![AutoDPR user interface](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
 
 .caption[
 **Fig. 1:** Image caption
