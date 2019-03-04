@@ -14,6 +14,7 @@
 | RP	| Reconfigurable Partition 
 | MM	| Main Module
 
+
 # Introduction:
 
 The DPR Utility allows the developers to convert their static design into a reconfigurable one. The DPR Utility has a simple GUI interface to facilitate the users work to apply the DPR technique.
