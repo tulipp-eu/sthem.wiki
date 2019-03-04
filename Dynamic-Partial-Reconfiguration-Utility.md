@@ -1,6 +1,6 @@
 # Abbreviations:
 
-|Abbreviation | Explanation  |
+| Abbreviation | Explanation  |
 |-------------|--------------|
 | DPR	| Dynamic Partial Reconfiguration |
 | RM	| Reconfigurable Module           |
