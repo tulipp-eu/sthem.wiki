@@ -8,6 +8,7 @@
 | 1 ohm           | 0mA - 125mA   |
 | 10 ohm          | 0mA - 12.5mA  |
 
+|-----------------|---------------|
 | DPR	| Dynamic Partial Reconfiguration
 | RM	| Reconfigurable Module
 | RP	| Reconfigurable Partition 
