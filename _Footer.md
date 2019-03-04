@@ -1,1 +1,1 @@
-<img src="images/tulipp.png" height="50">&nbsp;&nbsp;&nbsp;<img src="images/ntnu.png" height="40">
+<img src="images/tulipp.png" height="50">&nbsp;&nbsp;&nbsp;<img src="images/ntnu.png" height="40">&nbsp;&nbsp;&nbsp;<img src="https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/TU_Dresden_Logo.png" height="40">
