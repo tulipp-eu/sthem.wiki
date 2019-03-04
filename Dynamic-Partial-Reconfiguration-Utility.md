@@ -1,10 +1,12 @@
 # Abbreviations:
+
 DPR	Dynamic Partial Reconfiguration
 RM	Reconfigurable Module
 RP	Reconfigurable Partition 
 MM	Main Module
 
 # Introduction:
+
 The DPR Utility allows the developers to convert their static design into a reconfigurable one. The DPR Utility has a simple GUI interface to facilitate the users work to apply the DPR technique.
 
 # System requirements:
@@ -29,6 +31,7 @@ b.	Windows: C:\Xilinx\SDx
 3.	Zedboard
 
 # How to use:
+
 1.	First put the AutoDPR in any folder. Developer can place it in the same working directory - beside the Debug or Release folder - to organize their work if they have different examples.
 2.	Using the executables (Linux / Windows OS)
 a.	Open the terminal. 
@@ -92,9 +95,8 @@ c.	Set decouple signal to 0 to allow the normal flow of the design.
 XDcfg_TransferBitfile(DcfgInstPtr, PartialCfg, PartialAddress, PARTIAL_Config_One_LEN);
 	XGpioPs_WritePin(&psGpioInstancePtr,iPinNumberEMIO_START, 0);
 
+# Limitations:
 
-
-Limitations:
 1.	Working with Xilinx tools only.
 2.	The tool has default floorplanning for the stated Xilinx chips that are used in the Tulipp project. If another chip is used, developers can manually edit the autodpr.tcl file and add a custom floorplanning (where they need the design to be implemented on the Chip). As shown in Figure 3.
 
@@ -102,8 +104,8 @@ if {$chip == "xc7z020clg484-1"} {
    puts "Floorplanning for Zedboard          :$chip              "
 set floorplan "SLICE_X0Y0:SLICE_X113Y49 DSP48_X0Y0:DSP48_X4Y19 RAMB18_X0Y0:RAMB18_X5Y19 RAMB36_X0Y0:RAMB36_X5Y9"}
 
+# References:
 
-References:
 1.	SDSoC Environment User Guide (UG1027)
 2.	SDSoC Environment Tutorial: Introduction (UG1028)
 
