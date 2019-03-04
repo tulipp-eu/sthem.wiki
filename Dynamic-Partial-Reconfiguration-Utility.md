@@ -50,26 +50,11 @@ d.	$python3 autodpr.py
 The terminal will show the progress of the tool
 4.	The GUI has fields to be filled by the user as shown in Figure 1.
 
-![AutoDPR](/sthem/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
 
-![AutoDPR user interface](images/AutoDPR_GUI.jpg)
-
-
-[[https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg|alt=AutoDPR user interface]]
-
-Figure 1 AutoDPR user interface
-
-.center[
-
-![AutoDPR user interface](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
-*image_caption*
+![AutoDPR_GUI](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
+# Figure 1 # AutoDPR user interface
 
 
-.caption[
-**Fig. 1:** Image caption
-]
-
-]
 
 ## The first field (Main Module Name) (MM):
 
