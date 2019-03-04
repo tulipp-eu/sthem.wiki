@@ -1,31 +1,34 @@
-DPR Utility User Guide
-
-Abbreviations:
+# Abbreviations:
 DPR	Dynamic Partial Reconfiguration
 RM	Reconfigurable Module
 RP	Reconfigurable Partition 
 MM	Main Module
 
-Introduction:
+# Introduction:
 The DPR Utility allows the developers to convert their static design into a reconfigurable one. The DPR Utility has a simple GUI interface to facilitate the users work to apply the DPR technique.
-System requirements:
+
+# System requirements:
+
 1.	Xilinx SDx v.2017.2, v.2017.3, v.2017.4, v.2018.1, v.2018.2 and v.2018.3
 2.	TCL/Tk version 8.5, Python version 3.6.5 (with tkinker library)
 3.	Operating Systems: Linux Ubuntu 16.04 LTS and 18.04 LTS, Windows 10
-Prerequisite:
+
+# Prerequisite:
+
 1.	SDx is installed in the default directory 
 a.	Linux: /opt/Xilinx/SDx
 b.	Windows: C:\Xilinx\SDx
 2.	Set your environmental variables in Linux or Windows to the Xilinx installation directory
 3.	In the SDx project, software modules are selected as hardware accelerated functions on the FPGA [1,2].
 4.	The design is built by the previous stated versions of SDx [1,2].
-Supported Platforms:
+
+# Supported Platforms:
+
 1.	Tulipp platform Z7030
 2.	Tulipp platform Ultrascale+ ZU3EG
 3.	Zedboard
 
-
-How to use:
+# How to use:
 1.	First put the AutoDPR in any folder. Developer can place it in the same working directory - beside the Debug or Release folder - to organize their work if they have different examples.
 2.	Using the executables (Linux / Windows OS)
 a.	Open the terminal. 
@@ -43,16 +46,24 @@ The terminal will show the progress of the tool
  
 Figure 1 DPR tool user interface
 
-The first field (Main Module Name) (MM):
+## The first field (Main Module Name) (MM):
+
 Insert the main module name that is required to be dynamically reconfigured. This function name must be the same as the one used in the C/C++ code within the SDSoC tool.
-The second field (Reconfigurable Module Names) (RM):
+
+## The second field (Reconfigurable Module Names) (RM):
+
 In this field, insert the other functions that will substitute the main module during the lifetime execution of the application.
 The inserted functions must have the same names as used in the C/C++ code. If there is more than one function, they must be separated by a comma “,”. For example, “Sepia, Amaro, Lark”.
-The third field (Project path):
+
+## The third field (Project path):
+
 In this field, the user inserts the full path of his/her SDSoC build project. If the developer builds his/her project targeting Debug mode, then he/she must point the project path to the Debug folder. If the developer uses the Release as a build target, then the project path will have the Release folder. For example, “/home/Workspace/tulipp_demo_3/Debug” or “/home/Workspace/tulipp_demo_3/Release”. 
 The developer is free to make a custom build and name it. In this case, the project path will contain the new name, for example “/home/Workspace/tulipp_demo_3/<USER_DEFINED_BUILD>”. Defining a custom build is not within the scope of this document.
-The output directory:
+
+# The output directory:
+
 The generated bit-stream files will be located in the <build_directory>/AutoDPR/pr_bitstream directory. The directory is structured as follows:
+
 1. Main configuration is named as follows
 MM.bit: full design bit-stream including the main module as a default configuration.
 MM_pblock_MM_partial.bit: MM partial bit file. 
