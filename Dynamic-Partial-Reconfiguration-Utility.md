@@ -59,6 +59,16 @@ The terminal will show the progress of the tool
 
 Figure 1 AutoDPR user interface
 
+.center[
+
+![My image](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
+
+.caption[
+**Fig. 1:** Image caption
+]
+
+
+
 ## The first field (Main Module Name) (MM):
 
 Insert the main module name that is required to be dynamically reconfigured. This function name must be the same as the one used in the C/C++ code within the SDSoC tool.
