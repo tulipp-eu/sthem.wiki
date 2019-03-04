@@ -55,7 +55,7 @@ The terminal will show the progress of the tool
 ![AutoDPR user interface](images/AutoDPR_GUI.jpg)
 
 
-[[https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg]]
+[[https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg|alt=AutoDPR user interface]]
 
 Figure 1 AutoDPR user interface
 
