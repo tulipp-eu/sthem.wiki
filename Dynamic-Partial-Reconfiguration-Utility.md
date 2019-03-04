@@ -2,8 +2,6 @@
 
 | Shunt size (Rs) | Current range |
 |-----------------|---------------|
-
-
 | DPR	       |  Dynamic Partial Reconfiguration      |
 | 0.05 ohm        |  0A - 2.5A    |
 | 0.1 ohm         |  0A - 1.25A   |
