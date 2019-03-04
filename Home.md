@@ -23,6 +23,7 @@ The TULIPP toolchain is called STHEM - an acronym for *Supporting uTilities for 
 * Utilities:
   * [[Analysis Utility]]
   * [[Power Measurement Utility]]
+  * [[Dynamic Partial Reconfiguration Utility]]
 * [[Tutorial]]
 * [[Version history]]
 
