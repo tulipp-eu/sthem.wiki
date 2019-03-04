@@ -54,6 +54,10 @@ The terminal will show the progress of the tool
 ![AutoDPR_GUI](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
 .center[.caption[**Figure 1:** AutoDPR user interface]]
 
+<figure class="image">
+  <img src="{{ https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg }}" alt="{{ AutoDPR_GUI }}">
+  <figcaption>{{ AutoDPR user interface }}</figcaption>
+</figure>
 
 
 ## The first field (Main Module Name) (MM):
