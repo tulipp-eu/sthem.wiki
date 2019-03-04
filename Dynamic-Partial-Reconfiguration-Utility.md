@@ -49,8 +49,11 @@ c.	$cd workDirectory/autodpr
 d.	$python3 autodpr.py
 The terminal will show the progress of the tool
 4.	The GUI has fields to be filled by the user as shown in Figure 1.
- 
-Figure 1 DPR tool user interface
+
+
+![AutoDPR user interface](images/AutoDPR_GUI.jpg)
+
+Figure 1 AutoDPR user interface
 
 ## The first field (Main Module Name) (MM):
 
