@@ -52,13 +52,7 @@ The terminal will show the progress of the tool
 
 
 ![AutoDPR_GUI](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg)
-.center[.caption[**Figure 1:** AutoDPR user interface]]
-
-<figure class="image">
-  <img src="{{ https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/AutoDPR_GUI.jpg }}" alt="{{ AutoDPR_GUI }}">
-  <figcaption>{{ AutoDPR user interface }}</figcaption>
-</figure>
-
+**Figure 1:** AutoDPR user interface
 
 ## The first field (Main Module Name) (MM):
 
@@ -102,18 +96,16 @@ a.	Set decouple signal to 1 to decouple the outputs.
 b.	Reconfigure the RM.
 c.	Set decouple signal to 0 to allow the normal flow of the design.
 
-	XGpioPs_WritePin(&psGpioInstancePtr,iPinNumberEMIO_START, 1);
-XDcfg_TransferBitfile(DcfgInstPtr, PartialCfg, PartialAddress, PARTIAL_Config_One_LEN);
-	XGpioPs_WritePin(&psGpioInstancePtr,iPinNumberEMIO_START, 0);
+![decouple_code](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/Decoupling_code.JPG)
+**Figure 2:** Decouple C code
 
 # Limitations:
 
 1.	Working with Xilinx tools only.
 2.	The tool has default floorplanning for the stated Xilinx chips that are used in the Tulipp project. If another chip is used, developers can manually edit the autodpr.tcl file and add a custom floorplanning (where they need the design to be implemented on the Chip). As shown in Figure 3.
 
-if {$chip == "xc7z020clg484-1"} {
-   puts "Floorplanning for Zedboard          :$chip              "
-set floorplan "SLICE_X0Y0:SLICE_X113Y49 DSP48_X0Y0:DSP48_X4Y19 RAMB18_X0Y0:RAMB18_X5Y19 RAMB36_X0Y0:RAMB36_X5Y9"}
+![custom_floorplan](https://github.com/tulipp-eu/sthem/blob/master/dynamic_partial_reconfiguration_utility/images/add_custom_platform.JPG)
+**Figure 3:** Add custom floorplanning
 
 # References:
 
