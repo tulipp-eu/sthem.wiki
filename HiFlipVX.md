@@ -107,3 +107,7 @@ Further functionality will be added to the library:
 	- Mean and Standard Deviation
 	- Min, Max Location
 	- Equalize Histogram	
+
+## External Link
+
+Further developments of the library can be found in [https://github.com/TUD-ADS/hiflipvx](https://github.com/TUD-ADS/hiflipvx)
