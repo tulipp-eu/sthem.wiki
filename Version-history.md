@@ -6,6 +6,7 @@
 * PMU
   * Autodetecting target board configuration
   * Receives idcode/irlen values over USB
+  * Support for single samples over USB
 
 # V1.5
 * Analysis Utility
